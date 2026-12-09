@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f1eee5;
+    color: #222f28;
+    font: 1rem/1.6 system-ui, sans-serif;
+}
+
+.wrap {
+    width: min(68rem, calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+.site-header {
+    background: #203b2f;
+    padding-block: 1rem;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1.5rem;
+}
+
+a {
+    color: #245740;
+    text-underline-offset: .16em;
+}
+
+.site-header a, .button {
+    color: #fff;
+}
+
+.intro {
+    padding-block: clamp(2rem, 6vw, 5rem) 1.5rem;
+}
+
+.intro p {
+    max-width: 58ch;
+    font-size: 1.15rem;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+    line-height: 1.12;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 4.8rem);
+    max-width: 15ch;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: clamp(1.65rem, 4vw, 2.5rem);
+    margin-bottom: .75rem;
+}
+
+figure {
+    margin: 0 0 2rem;
+}
+
+.trail-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 34rem;
+    object-fit: cover;
+    border-radius: .8rem;
+}
+
+figcaption {
+    margin-top: .5rem;
+    font-size: .9rem;
+}
+
+.panel {
+    background: #fffdf7;
+    border: 1px solid #d7ded5;
+    border-radius: .8rem;
+    padding: clamp(1rem, 4vw, 2.5rem);
+    margin-block: 1rem;
+    scroll-margin-top: 1rem;
+}
+
+ol > li + li {
+    margin-top: .7rem;
+}
+
+.button {
+    display: inline-block;
+    border-radius: .4rem;
+    background: #245740;
+    padding: .55rem .9rem;
+    font-weight: 650;
+}
+
+iframe {
+    display: block;
+    border: 0;
+    width: 100%;
+}
+
+.video iframe {
+    aspect-ratio: 16 / 9;
+}
+
+.dashboard iframe {
+    height: 760px;
+}
+
+footer {
+    padding-block: 1rem 2rem;
+}
